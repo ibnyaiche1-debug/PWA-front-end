@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Basic Meta Tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gym App - Salle de sport premium ouverte 24h/24. Equipements professionnels, coachs certifiés et programmes sur mesure pour atteindre vos objectifs fitness.">
+  <meta name="keywords" content="salle de sport, fitness, musculation, cardio, yoga, boxe, nutrition, coaching, paris, gym">
+  <meta name="author" content="Gym App">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="French">
+  <meta name="revisit-after" content="7 days">
+  
+  <!-- Theme & Colors -->
+  <meta name="theme-color" content="#00ff88">
+  <meta name="msapplication-TileColor" content="#00ff88">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://gymapp.fr">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gymapp.fr">
+  <meta property="og:title" content="Gym App - Salle de Sport Premium">
+  <meta property="og:description" content="Votre partenaire fitness depuis 2009. Equipements premium, coachs certifiés et programmes sur mesure.">
+  <meta property="og:image" content="https://gymapp.fr/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Gym App">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://gymapp.fr">
+  <meta name="twitter:title" content="Gym App - Salle de Sport Premium">
+  <meta name="twitter:description" content="Votre partenaire fitness depuis 2009. Equipements premium, coachs certifiés et programmes sur mesure.">
+  <meta name="twitter:image" content="https://gymapp.fr/images/twitter-image.jpg">
+  <meta name="twitter:creator" content="@gymapp">
+  
+  <!-- Title -->
+  <title>Gym App - Salle de Sport Premium | Ouvert 24h/24</title>
+  
+  <!-- Manifest -->
+  <link rel="manifest" href="manifest.json">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="images/icon-192x192.svg">
+  <link rel="apple-touch-icon" href="images/icon-192x192.svg">
+  
+  <!-- Preconnect for Performance -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <!-- Stylesheets -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsActivityLocation",
+    "name": "Gym App",
+    "description": "Salle de sport premium avec équipements professionnels et coachs certifiés",
+    "url": "https://gymapp.fr",
+    "telephone": "+33123456789",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Avenue de la Forme",
+      "addressLocality": "Paris",
+      "postalCode": "75015",
+      "addressCountry": "FR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "48.8566",
+      "longitude": "2.3522"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "HoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    ],
+    "priceRange": "€€",
+    "image": "https://gymapp.fr/images/og-image.jpg",
+    "sameAs": [
+      "https://www.facebook.com/gymapp",
+      "https://www.instagram.com/gymapp",
+      "https://www.youtube.com/gymapp",
+      "https://www.tiktok.com/@gymapp"
+    ]
+  }
+  </script>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="80">
+
+  <!-- Skip to Content Link (Accessibility) -->
+  <a href="#main-content" class="visually-hidden-focusable p-3" style="background: var(--neon); color: var(--dark); z-index: 10000;">
+    Aller au contenu principal
+  </a>
+
+  <!-- Loader -->
+  <div id="loader" class="loader-screen" role="progressbar" aria-label="Chargement de l'application">
+    <div class="loader-content">
+      <div class="loader-logo" aria-hidden="true">GYM<span>APP</span></div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+      <p class="text-gray mt-2">Chargement...</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar navbar-expand-lg fixed-top" role="navigation" aria-label="Navigation principale">
+    <div class="container">
+      <a class="navbar-brand" href="#" aria-label="Gym App - Accueil">
+        <i class="fas fa-dumbbell brand-icon" aria-hidden="true"></i>
+        GYM<span class="brand-accent">APP</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Menu de navigation">
+        <span class="toggler-line" aria-hidden="true"></span>
+        <span class="toggler-line" aria-hidden="true"></span>
+        <span class="toggler-line" aria-hidden="true"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#hero" aria-current="page">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">A Propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#schedule">Planning</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Témoignages</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Tarifs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3"><a href="#pricing" class="btn btn-neon btn-sm nav-cta">S'abonner</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero" aria-label="Section principale">
+      <div class="hero-particles" id="particles" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="container">
+          <div class="row align-items-center min-vh-100">
+            <div class="col-lg-8 mx-auto text-center">
+              <div class="hero-badge mb-4" role="status">
+                <span class="badge-pulse" aria-hidden="true"></span>
+                <span>Ouvert 24h/24 - 7j/7</span>
+              </div>
+              <h1 class="hero-title">
+                <span class="title-line">Forgez Votre</span>
+                <span class="title-line title-accent">Légende</span>
+              </h1>
+              <p class="hero-subtitle">
+                Equipements professionnels, coachs certifiés et une communauté qui vous pousse à dépasser vos limites.
+              </p>
+              <div class="hero-stats row g-3 justify-content-center mb-5">
+                <div class="col-4 col-md-3">
+                  <div class="stat-item">
+                    <div class="stat-number" data-count="2500" aria-label="2500 membres">0</div>
+                    <div class="stat-label">Membres</div>
+                  </div>
+                </div>
+                <div class="col-4 col-md-3">
+                  <div class="stat-item">
+                    <div class="stat-number" data-count="45" aria-label="45 coachs">0</div>
+                    <div class="stat-label">Coachs</div>
+                  </div>
+                </div>
+                <div class="col-4 col-md-3">
+                  <div class="stat-item">
+                    <div class="stat-number" data-count="120" aria-label="120 cours par semaine">0</div>
+                    <div class="stat-label">Cours/semaine</div>
+                  </div>
+                </div>
+              </div>
+              <div class="hero-buttons">
+                <button id="btn-hero-subscribe" class="btn btn-neon btn-lg me-3 mb-2" aria-label="Commencer un abonnement">
+                  <i class="fas fa-crown me-2" aria-hidden="true"></i>Commencer
+                </button>
+                <a href="#about" class="btn btn-outline-neon btn-lg mb-2" aria-label="Découvrir la salle">
+                  <i class="fas fa-play-circle me-2" aria-hidden="true"></i>Découvrir
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <a href="#about" class="scroll-indicator"><span></span></a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-6" aria-label="A propos de Gym App">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="about-images" aria-label="Images de la salle de sport">
+              <div class="about-img-main">
+                <div class="img-placeholder about-img-1" role="img" aria-label="Zone de musculation">
+                  <i class="fas fa-dumbbell" aria-hidden="true"></i>
+                </div>
+              </div>
+              <div class="about-img-secondary">
+                <div class="img-placeholder about-img-2" role="img" aria-label="Zone cardio">
+                  <i class="fas fa-heartbeat" aria-hidden="true"></i>
+                </div>
+              </div>
+              <div class="experience-badge">
+                <span class="exp-number">15+</span>
+                <span class="exp-text">Années<br>d'expérience</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="section-header">
+              <span class="section-tag">A Propos</span>
+              <h2 class="section-title">Votre Partenaire <span class="text-neon">Fitness</span></h2>
+            </div>
+            <p class="section-text">
+              Depuis 2009, Gym App révolutionne l'expérience fitness. Notre mission : vous offrir un environnement professionnel où chaque séance compte.
+            </p>
+            <p class="section-text">
+              Avec plus de 2500 m² d'équipements dernier cri, 45 coachs certifiés et des programmes sur mesure, nous accompagnons chaque membre vers ses objectifs.
+            </p>
+            <div class="about-features row g-3 mt-4">
+              <div class="col-6">
+                <div class="feature-item">
+                  <i class="fas fa-check-circle text-neon" aria-hidden="true"></i>
+                  <span>Equipements premium</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="feature-item">
+                  <i class="fas fa-check-circle text-neon" aria-hidden="true"></i>
+                  <span>Coachs certifiés</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="feature-item">
+                  <i class="fas fa-check-circle text-neon" aria-hidden="true"></i>
+                  <span>Nutrition personnalisée</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="feature-item">
+                  <i class="fas fa-check-circle text-neon" aria-hidden="true"></i>
+                  <span>Suivi digital</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-4">
+              <a href="#services" class="btn btn-neon">
+                Nos Services <i class="fas fa-arrow-right ms-2" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Banner -->
+    <section class="stats-banner py-5" aria-label="Statistiques">
+      <div class="container">
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3">
+            <div class="banner-stat">
+              <i class="fas fa-users" aria-hidden="true"></i>
+              <div class="banner-number" data-count="2500">0</div>
+              <div class="banner-label">Membres Actifs</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="banner-stat">
+              <i class="fas fa-trophy" aria-hidden="true"></i>
+              <div class="banner-number" data-count="48">0</div>
+              <div class="banner-label">Trophées</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="banner-stat">
+              <i class="fas fa-fire" aria-hidden="true"></i>
+              <div class="banner-number" data-count="15000">0</div>
+              <div class="banner-label">Calories/Jour</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="banner-stat">
+              <i class="fas fa-star" aria-hidden="true"></i>
+              <div class="banner-number" data-count="98">0</div>
+              <div class="banner-label">% Satisfaction</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section py-6" aria-label="Nos services">
+      <div class="container">
+        <div class="section-header text-center mb-5">
+          <span class="section-tag">Nos Services</span>
+          <h2 class="section-title">Ce Que Nous <span class="text-neon">Proposons</span></h2>
+          <p class="section-subtitle mx-auto">Programmes complets adaptés à tous les niveaux</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card" tabindex="0" role="article" aria-label="Musculation">
+              <div class="service-icon-wrap" aria-hidden="true"><i class="fas fa-dumbbell"></i></div>
+              <h4>Musculation</h4>
+              <p>Plus de 200 machines et poids libres. Zones dédiées force, hypertrophie et powerlifting.</p>
+              <a href="#" class="service-link" aria-label="En savoir plus sur la musculation">
+                En savoir plus <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card" tabindex="0" role="article" aria-label="Boxe et MMA">
+              <div class="service-icon-wrap" aria-hidden="true"><i class="fas fa-fist-raised"></i></div>
+              <h4>Boxe & MMA</h4>
+              <p>Ring professionnel, sacs de frappe et cours collectifs encadrés par des champions.</p>
+              <a href="#" class="service-link" aria-label="En savoir plus sur la boxe">
+                En savoir plus <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card" tabindex="0" role="article" aria-label="Yoga et Pilates">
+              <div class="service-icon-wrap" aria-hidden="true"><i class="fas fa-spa"></i></div>
+              <h4>Yoga & Pilates</h4>
+              <p>Studios dédiés avec vue panoramique. Cours Vinyasa, Hatha et Pilates reformer.</p>
+              <a href="#" class="service-link" aria-label="En savoir plus sur le yoga">
+                En savoir plus <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card" tabindex="0" role="article" aria-label="Cardio et HIIT">
+              <div class="service-icon-wrap" aria-hidden="true"><i class="fas fa-running"></i></div>
+              <h4>Cardio & HIIT</h4>
+              <p>Tapis, rameurs, vélos connectés. Cours HIIT, spinning et circuit training.</p>
+              <a href="#" class="service-link" aria-label="En savoir plus sur le cardio">
+                En savoir plus <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card" tabindex="0" role="article" aria-label="Nutrition">
+              <div class="service-icon-wrap" aria-hidden="true"><i class="fas fa-apple-alt"></i></div>
+              <h4>Nutrition</h4>
+              <p>Diététiciens diplômés, plans alimentaires personnalisés et bilans corporels.</p>
+              <a href="#" class="service-link" aria-label="En savoir plus sur la nutrition">
+                En savoir plus <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card" tabindex="0" role="article" aria-label="Spa et récupération">
+              <div class="service-icon-wrap" aria-hidden="true"><i class="fas fa-hot-tub"></i></div>
+              <h4>Spa & Récupération</h4>
+              <p>Sauna, hammam, jacuzzi, cryothérapie et massages sportifs.</p>
+              <a href="#" class="service-link" aria-label="En savoir plus sur le spa">
+                En savoir plus <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Schedule Section (NEW) -->
+    <section id="schedule" class="py-6 bg-dark-alt" aria-label="Planning des cours">
+      <div class="container">
+        <div class="section-header text-center mb-5">
+          <span class="section-tag">Planning</span>
+          <h2 class="section-title">Cours <span class="text-neon">Collectifs</span></h2>
+          <p class="section-subtitle mx-auto">Réservez votre place en ligne</p>
+        </div>
+        <div class="table-responsive">
+          <table class="table table-dark schedule-table" aria-label="Emploi du temps des cours">
+            <thead>
+              <tr>
+                <th scope="col">Heure</th>
+                <th scope="col">Lundi</th>
+                <th scope="col">Mardi</th>
+                <th scope="col">Mercredi</th>
+                <th scope="col">Jeudi</th>
+                <th scope="col">Vendredi</th>
+                <th scope="col">Samedi</th>
+                <th scope="col">Dimanche</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>06:00</td>
+                <td><span class="schedule-item">Cardio</span></td>
+                <td><span class="schedule-item">Yoga</span></td>
+                <td><span class="schedule-item">Cardio</span></td>
+                <td><span class="schedule-item">Yoga</span></td>
+                <td><span class="schedule-item">Cardio</span></td>
+                <td><span class="schedule-item">HIIT</span></td>
+                <td>-</td>
+              </tr>
+              <tr>
+                <td>09:00</td>
+                <td><span class="schedule-item">Pilates</span></td>
+                <td><span class="schedule-item">CrossFit</span></td>
+                <td><span class="schedule-item">Pilates</span></td>
+                <td><span class="schedule-item">CrossFit</span></td>
+                <td><span class="schedule-item">Pilates</span></td>
+                <td><span class="schedule-item">Yoga</span></td>
+                <td><span class="schedule-item">Stretch</span></td>
+              </tr>
+              <tr>
+                <td>12:00</td>
+                <td><span class="schedule-item">HIIT</span></td>
+                <td><span class="schedule-item">Boxe</span></td>
+                <td><span class="schedule-item">HIIT</span></td>
+                <td><span class="schedule-item">Boxe</span></td>
+                <td><span class="schedule-item">HIIT</span></td>
+                <td>-</td>
+                <td>-</td>
+              </tr>
+              <tr>
+                <td>18:00</td>
+                <td><span class="schedule-item">CrossFit</span></td>
+                <td><span class="schedule-item">MMA</span></td>
+                <td><span class="schedule-item">CrossFit</span></td>
+                <td><span class="schedule-item">MMA</span></td>
+                <td><span class="schedule-item">CrossFit</span></td>
+                <td><span class="schedule-item">Boxe</span></td>
+                <td>-</td>
+              </tr>
+              <tr>
+                <td>20:00</td>
+                <td><span class="schedule-item">Yoga</span></td>
+                <td><span class="schedule-item">Stretch</span></td>
+                <td><span class="schedule-item">Yoga</span></td>
+                <td><span class="schedule-item">Stretch</span></td>
+                <td><span class="schedule-item">Yoga</span></td>
+                <td>-</td>
+                <td><span class="schedule-item">Méditation</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="text-center mt-4">
+          <a href="#pricing" class="btn btn-neon">
+            <i class="fas fa-calendar-check me-2" aria-hidden="true"></i>Réserver un cours
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section (NEW) -->
+    <section id="testimonials" class="py-6" aria-label="Témoignages de nos membres">
+      <div class="container">
+        <div class="section-header text-center mb-5">
+          <span class="section-tag">Témoignages</span>
+          <h2 class="section-title">Ce Qu'ils <span class="text-neon">Disent</span></h2>
+          <p class="section-subtitle mx-auto">Découvrez les expériences de nos membres</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="testimonial-card glass-card p-4">
+              <div class="testimonial-stars mb-3" aria-label="5 étoiles">
+                <i class="fas fa-star text-neon" aria-hidden="true"></i>
+                <i class="fas fa-star text-neon" aria-hidden="true"></i>
+                <i class="fas fa-star text-neon" aria-hidden="true"></i>
+                <i class="fas fa-star text-neon" aria-hidden="true"></i>
+                <i class="fas fa-star text-neon" aria-hidden="true"></i>
+              </div>
+              <p class="testimonial-text mb-4">
+                "Gym App a transformé ma vie. Les coachs sont incroyables et l'ambiance est motivante. J'ai perdu 15kg en 6 mois !"
+              </p>
+              <div class="testimonial-author d-flex align-items-center gap-3">
+                <div class="author-avatar" aria-hidden="true">
+                  <i class="fas fa-user-circle fa-2x text-neon"></i>
+                </div>
+                <div>
+                  <strong class="author-name">Marie Dubois</strong>
+                  <p class="author-role text-gray mb-0">Membre depuis 2022</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="testimonial-card glass-card p-4">
+              <div class="testimonial-stars mb-3" aria-label="5 étoiles">
+                <i class="fas fa-star text-neon" aria-hidden="true"></i>
+                <i class="fas fa-star text-neon" aria-hidden="true"></i>
+                <i class="fas fa-star text-neon" aria-hidden="true"></i>
+                <i class="fas fa-star text-neon" aria-hidden="true"></i>
+                <i class="fas fa-star text-neon" aria-hidden="true"></i>
+              </div>
+              <p class="testimonial-text mb-4">
+                "Les cours collectifs sont excellents. J'adore particulièrement les séances de boxe. L'équipe est professionnelle et à l'écoute."
+              </p>
+              <div class="testimonial-author d-flex align-items-center gap-3">
+                <div class="author-avatar" aria-hidden="true">
+                  <i class="fas fa-user-circle fa-2x text-neon"></i>
+                </div>
+                <div>
+                  <strong class="author-name">Thomas Martin</strong>
+                  <p class="author-role text-gray mb-0">Membre depuis 2021</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="testimonial-card glass-card p-4">
+              <div class="testimonial-stars mb-3" aria-label="5 étoiles">
+                <i class="fas fa-star text-neon" aria-hidden="true"></i>
+                <i class="fas fa-star text-neon" aria-hidden="true"></i>
+                <i class="fas fa-star text-neon" aria-hidden="true"></i>
+                <i class="fas fa-star text-neon" aria-hidden="true"></i>
+                <i class="fas fa-star text-neon" aria-hidden="true"></i>
+              </div>
+              <p class="testimonial-text mb-4">
+                "Ouvert 24h/24, c'est parfait pour mon emploi du temps chargé. Les équipements sont toujours propres et bien entretenus."
+              </p>
+              <div class="testimonial-author d-flex align-items-center gap-3">
+                <div class="author-avatar" aria-hidden="true">
+                  <i class="fas fa-user-circle fa-2x text-neon"></i>
+                </div>
+                <div>
+                  <strong class="author-name">Sophie Bernard</strong>
+                  <p class="author-role text-gray mb-0">Membre depuis 2023</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section py-6 bg-dark-alt" aria-label="Nos tarifs">
+      <div class="container">
+        <div class="section-header text-center mb-5">
+          <span class="section-tag">Nos Tarifs</span>
+          <h2 class="section-title">Choisissez Votre <span class="text-neon">Forfait</span></h2>
+          <p class="section-subtitle mx-auto">Formules flexibles adaptées à votre budget</p>
+        </div>
+        <div class="row g-4 justify-content-center align-items-start">
+          <div class="col-md-4">
+            <div class="pricing-card">
+              <div class="pricing-header">
+                <h3>Basique</h3>
+                <div class="pricing-price">
+                  <span class="currency">EUR</span>
+                  <span class="amount">19</span>
+                  <span class="period">/mois</span>
+                </div>
+              </div>
+              <div class="pricing-body">
+                <ul class="pricing-features">
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Accès salle de sport</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Vestiaires standard</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> 1 cours collectif/semaine</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Horaires 6h-23h</li>
+                  <li class="disabled"><i class="fas fa-times" aria-hidden="true"></i> Spa & sauna</li>
+                  <li class="disabled"><i class="fas fa-times" aria-hidden="true"></i> Coaching privé</li>
+                </ul>
+              </div>
+              <div class="pricing-footer">
+                <button class="btn btn-outline-neon btn-subscribe w-100" aria-label="S'abonner au forfait Basique">
+                  S'abonner
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="pricing-card pricing-featured">
+              <div class="pricing-badge">Le Plus Populaire</div>
+              <div class="pricing-header">
+                <h3>Premium</h3>
+                <div class="pricing-price">
+                  <span class="currency">EUR</span>
+                  <span class="amount">39</span>
+                  <span class="period">/mois</span>
+                </div>
+              </div>
+              <div class="pricing-body">
+                <ul class="pricing-features">
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Accès illimité 24h/24</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Vestiaires premium</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Cours collectifs illimités</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Accès spa & sauna</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> 1 coaching privé/mois</li>
+                  <li class="disabled"><i class="fas fa-times" aria-hidden="true"></i> Plan nutritionnel</li>
+                </ul>
+              </div>
+              <div class="pricing-footer">
+                <button class="btn btn-neon btn-subscribe w-100" aria-label="S'abonner au forfait Premium">
+                  S'abonner
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="pricing-card">
+              <div class="pricing-header">
+                <h3>Elite</h3>
+                <div class="pricing-price">
+                  <span class="currency">EUR</span>
+                  <span class="amount">69</span>
+                  <span class="period">/mois</span>
+                </div>
+              </div>
+              <div class="pricing-body">
+                <ul class="pricing-features">
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Tout le pack Premium</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Coaching personnalisé</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Plan nutritionnel complet</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Accès invités (2/mois)</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Massages inclus</li>
+                  <li><i class="fas fa-check" aria-hidden="true"></i> Application mobile pro</li>
+                </ul>
+              </div>
+              <div class="pricing-footer">
+                <button class="btn btn-outline-neon btn-subscribe w-100" aria-label="S'abonner au forfait Elite">
+                  S'abonner
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pricing-guarantee text-center mt-4">
+          <i class="fas fa-shield-alt text-neon me-2" aria-hidden="true"></i>
+          <span>Satisfait ou remboursé sous 30 jours</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section (NEW) -->
+    <section id="faq" class="py-6" aria-label="Questions fréquentes">
+      <div class="container">
+        <div class="section-header text-center mb-5">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-title">Questions <span class="text-neon">Fréquentes</span></h2>
+          <p class="section-subtitle mx-auto">Trouvez réponses à vos questions</p>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="accordion" id="faqAccordion">
+              <div class="accordion-item glass-card mb-3">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                    Quels sont les horaires d'ouverture ?
+                  </button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    La salle est ouverte 24h/24 et 7j/7 pour les membres Premium. Les membres Basique ont accès à la salle de 6h à 23h tous les jours.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item glass-card mb-3">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                    Puis-je annuler mon abonnement à tout moment ?
+                  </button>
+                </h3>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Oui, vous pouvez annuler votre abonnement à tout moment sans frais supplémentaires. Il suffit de nous contacter 30 jours avant la date de résiliation souhaitée.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item glass-card mb-3">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                    Y a-t-il un engagement de durée ?
+                  </button>
+                </h3>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Nos forfaits sont sans engagement. Vous pouvez choisir un abonnement mensuel renouvelable ou opter pour un engagement de 12 mois avec des tarifs préférentiels.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item glass-card mb-3">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                    Les cours collectifs sont-ils inclus ?
+                  </button>
+                </h3>
+                <div class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Cela dépend de votre forfait. Le forfait Basique inclut 1 cours par semaine, tandis que les forfaits Premium et Elite offrent un accès illimité à tous nos cours collectifs.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item glass-card mb-3">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                    Proposez-vous des séances d'essai ?
+                  </button>
+                </h3>
+                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Oui, nous offrons une séance d'essai gratuite pour vous permettre de découvrir nos installations et nos services avant de vous engager. Contactez-nous pour réserver votre créneau.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-6" aria-label="Nous contacter">
+      <div class="container">
+        <div class="section-header text-center mb-5">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Contactez-<span class="text-neon">nous</span></h2>
+          <p class="section-subtitle mx-auto">Une question ? Notre équipe vous répond sous 24h</p>
+        </div>
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <div class="contact-info">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="contact-detail">
+                  <h6>Adresse</h6>
+                  <p>123 Avenue de la Forme<br>75015 Paris</p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true"><i class="fas fa-phone-alt"></i></div>
+                <div class="contact-detail">
+                  <h6>Téléphone</h6>
+                  <p><a href="tel:+33123456789" class="text-gray text-decoration-none">+33 1 23 45 67 89</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true"><i class="fas fa-envelope"></i></div>
+                <div class="contact-detail">
+                  <h6>Email</h6>
+                  <p><a href="mailto:contact@gymapp.fr" class="text-gray text-decoration-none">contact@gymapp.fr</a></p>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true"><i class="fas fa-clock"></i></div>
+                <div class="contact-detail">
+                  <h6>Horaires</h6>
+                  <p>Lun-Dim : 24h/24 (Premium)<br>Lun-Dim : 6h-23h (Basique)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <form id="contact-form" class="contact-form glass-card p-4" aria-label="Formulaire de contact">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="contact-name">Nom</label>
+                  <input type="text" class="form-control bg-dark text-white border-neon" id="contact-name" name="name" placeholder="Votre nom" required aria-required="true">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="contact-email">Email</label>
+                  <input type="email" class="form-control bg-dark text-white border-neon" id="contact-email" name="email" placeholder="votre@email.com" required aria-required="true">
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="contact-subject">Sujet</label>
+                  <input type="text" class="form-control bg-dark text-white border-neon" id="contact-subject" name="subject" placeholder="Sujet" required aria-required="true">
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="contact-message">Message</label>
+                  <textarea class="form-control bg-dark text-white border-neon" id="contact-message" name="message" rows="4" placeholder="Votre message..." required aria-required="true"></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-neon w-100">
+                    <i class="fas fa-paper-plane me-2" aria-hidden="true"></i>Envoyer
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer py-5" role="contentinfo">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <i class="fas fa-dumbbell" aria-hidden="true"></i>
+            GYM<span>APP</span>
+          </div>
+          <p class="footer-text">
+            Votre partenaire fitness depuis 2009. Equipements premium, coachs certifiés et programmes sur mesure.
+          </p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            <a href="#" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <h6 class="footer-title">Liens</h6>
+          <ul class="footer-links">
+            <li><a href="#hero">Accueil</a></li>
+            <li><a href="#about">A Propos</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#pricing">Tarifs</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <h6 class="footer-title">Services</h6>
+          <ul class="footer-links">
+            <li><a href="#services">Musculation</a></li>
+            <li><a href="#services">Boxe</a></li>
+            <li><a href="#services">Yoga</a></li>
+            <li><a href="#services">Nutrition</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-4">
+          <h6 class="footer-title">Newsletter</h6>
+          <p class="footer-text">Recevez nos conseils fitness et offres exclusives.</p>
+          <form class="footer-newsletter" aria-label="Inscription newsletter">
+            <input type="email" class="form-control bg-dark text-white border-neon" placeholder="Votre email" aria-label="Email pour la newsletter" required>
+            <button type="submit" class="btn btn-neon" aria-label="S'inscrire">
+              <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom text-center mt-4 pt-4">
+        <p>&copy; 2024 Gym App. Tous droits réservés.</p>
+        <p class="mt-2">
+          <a href="#" class="text-gray text-decoration-none me-3">Mentions légales</a>
+          <a href="#" class="text-gray text-decoration-none me-3">Politique de confidentialité</a>
+          <a href="#" class="text-gray text-decoration-none">CGU</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Subscribe Modal -->
+  <div class="modal fade" id="subscribeModal" tabindex="-1" aria-labelledby="subscribeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content glass-card border-neon">
+        <div class="modal-header border-0">
+          <h5 class="modal-title text-neon fw-bold" id="subscribeModalLabel">S'abonner</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fermer"></button>
+        </div>
+        <div class="modal-body">
+          <form id="subscribe-form">
+            <div class="mb-3">
+              <label class="form-label text-white" for="sub-name">Nom complet</label>
+              <input type="text" class="form-control bg-dark text-white border-neon" id="sub-name" name="name" required aria-required="true">
+            </div>
+            <div class="mb-3">
+              <label class="form-label text-white" for="sub-email">Email</label>
+              <input type="email" class="form-control bg-dark text-white border-neon" id="sub-email" name="email" required aria-required="true">
+            </div>
+            <div class="mb-3">
+              <label class="form-label text-white" for="sub-phone">Téléphone</label>
+              <input type="tel" class="form-control bg-dark text-white border-neon" id="sub-phone" name="phone" placeholder="06 12 34 56 78" required aria-required="true">
+            </div>
+            <div class="mb-3">
+              <label class="form-label text-white" for="sub-plan">Forfait</label>
+              <select class="form-select bg-dark text-white border-neon" id="sub-plan" name="plan" required aria-required="true">
+                <option value="Basique">Basique - 19 EUR/mois</option>
+                <option value="Premium">Premium - 39 EUR/mois</option>
+                <option value="Elite">Elite - 69 EUR/mois</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label text-white" for="sub-card">Carte bancaire</label>
+              <input type="text" class="form-control bg-dark text-white border-neon" id="sub-card" name="card" placeholder="1234 5678 9012 3456" maxlength="19" required aria-required="true">
+              <div class="form-text text-gray">Paiement sécurisé. Vos données sont protégées.</div>
+            </div>
+            <button type="submit" class="btn btn-neon w-100">Confirmer l'abonnement</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Success Toast -->
+  <div class="toast-container position-fixed top-0 end-0 p-3">
+    <div id="successToast" class="toast glass-card border-neon" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="toast-header bg-transparent border-0">
+        <strong class="me-auto text-neon">Gym App</strong>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast" aria-label="Fermer"></button>
+      </div>
+      <div class="toast-body text-white">
+        Abonnement confirmé ! Bienvenue dans la communauté Gym App.
+      </div>
+    </div>
+  </div>
+
+  <!-- Install Banner -->
+  <div id="install-banner" class="install-banner d-none" role="alert">
+    <span class="text-white me-3">Installez Gym App sur votre écran d'accueil !</span>
+    <button id="btn-install" class="btn btn-neon btn-sm">Installer</button>
+    <button id="btn-dismiss" class="btn btn-link text-gray btn-sm" aria-label="Fermer">&times;</button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
